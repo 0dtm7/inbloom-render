@@ -1,0 +1,11 @@
+name = "inbloom-reminders"
+main = "src/index.js"
+compatibility_date = "2026-06-12"
+
+[triggers]
+crons = ["0 5 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "inbloom"
+database_id = "cb930196-d068-40de-baeb-30463928a850"

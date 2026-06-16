@@ -1,0 +1,11 @@
+name = "inbloom-surgut"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-06-12"
+
+[vars]
+ADMIN_PASSWORD = "inbloom2026"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "inbloom"
+database_id = "cb930196-d068-40de-baeb-30463928a850"
